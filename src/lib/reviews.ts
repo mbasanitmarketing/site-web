@@ -1,13 +1,21 @@
 /**
  * Avis Google de MBA Sanit.
  *
- * RELEVÉS À LA MAIN sur la fiche Google Business Profile le 12/09/2026 :
+ * RELEVÉS À LA MAIN sur la fiche Google Business Profile, mis à jour le
+ * 04/12/2026 :
  *   https://www.google.com/maps/place/MBA+SANIT/
  *
  * Ce ne sont pas des textes inventés — chaque avis ci-dessous est recopié
  * mot à mot depuis la fiche publique. À l'inverse, la note et le nombre
- * d'avis affichés jusqu'ici (4,9 / 127) étaient des valeurs de travail
+ * d'avis affichés au départ (4,9 / 127) étaient des valeurs de travail
  * sans rapport avec la réalité : elles sont corrigées ici.
+ *
+ * La fiche compte 6 avis ; 5 portent un texte et sont reproduits ici. Le
+ * sixième n'était pas affichable (Google limite l'affichage sans compte) :
+ * à ajouter à la main s'il a un commentaire.
+ *
+ * Les dates sont approximatives : Google n'affiche que « il y a un mois »
+ * / « il y a 3 semaines ». Elles ne sont pas montrées sur le site.
  *
  * Ces valeurs sont FIGÉES dans le code : elles ne se mettront pas à jour
  * toutes seules quand de nouveaux avis arriveront. Pour un rafraîchissement
@@ -32,17 +40,42 @@ export type Review = {
 export const REVIEWS_URL =
   "https://www.google.com/maps/place/MBA+SANIT/data=!4m7!3m6!1s0x48f77338128a8b91:0x61ce18c3f660c27b!8m2!3d46.20483!4d6.143039!16s%2Fg%2F11z47smjqp!19sChIJkYuKEjhz90gRe8Jg9sMYzmE";
 
-/** Note moyenne et nombre d'avis, relevés le 12/09/2026. */
+/** Note moyenne et nombre d'avis, relevés le 04/12/2026. */
 export const RATING = 5;
-export const COUNT = 1;
+export const COUNT = 6;
 
 export const REVIEWS: Review[] = [
   {
-    author: "Rosie Morville",
-    meta: "Local Guide · 23 avis",
+    author: "sven amez-droz",
     rating: 5,
-    date: "2026-09-12",
-    body: "J’ai eu l’occasion de travailler avec Fred, qui fait preuve d’un professionnalisme dingue ! J’ai rarement été aussi satisfaite, tant au niveau du service que de l’amabilité.",
+    date: "2026-11-04",
+    body: "Nous sommes ravis d’avoir fait appel à cette équipe pour la rénovation de notre salle de bain et nos travaux de sanitaires. Une équipe au top, très professionnelle, à l’écoute, disponible et toujours de bon conseil ! Le travail est soigné et le résultat est à la hauteur de nos attentes. C’est un vrai plaisir de faire appel à des artisans aussi sérieux. Nous recommandons les yeux fermés !",
+  },
+  {
+    author: "Rosie Morville",
+    meta: "Local Guide · 27 avis",
+    rating: 5,
+    date: "2026-11-04",
+    body: "Service exceptionnel, j'ai eu l'occasion de travailler avec Fred et son équipe et la qualité est a chaque fois en rendez-vous !",
+  },
+  {
+    author: "AD CONCEPTS 2.1 SARL",
+    rating: 5,
+    date: "2026-11-04",
+    body: "Nous mandatons MBA pour les installations sanitaires de nos chantiers. C'est un travail propre et minutieux à chaque fois. Merci à l'équipe.",
+  },
+  {
+    author: "Camille",
+    meta: "Local Guide · 30 avis",
+    rating: 5,
+    date: "2026-11-13",
+    body: "Travail efficace ! Je recommande",
+  },
+  {
+    author: "Camille Perois",
+    rating: 5,
+    date: "2026-11-13",
+    body: "Très professionnel!",
   },
 ];
 

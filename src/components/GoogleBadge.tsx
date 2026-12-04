@@ -5,7 +5,7 @@ import styles from "./GoogleBadge.module.css";
  * Pastille d'avis Google, fixe en bas à gauche — le pendant du bouton
  * WhatsApp, qui occupe le coin droit (cf. « badge google avis » demandé).
  *
- * Les chiffres viennent de la VRAIE fiche : 5,0 sur 1 avis (src/lib/
+ * Les chiffres viennent de la VRAIE fiche : 5,0 sur 6 avis (src/lib/
  * reviews.ts). La maquette de référence en montrait 4,9 sur 152 — ce sont
  * ceux d'un autre commerce, on ne les recopie pas.
  *
